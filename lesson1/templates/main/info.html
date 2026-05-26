@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Информация — Django Start</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1e1e2f, #2d2d44);
+            color: white;
+            min-height: 100vh;
+        }
+
+        header {
+            padding: 30px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgba(0, 0, 0, 0.2);
+        }
+
+        header h1 {
+            font-size: 28px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00d4ff;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px 50px;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            color: #d6d6d6;
+        }
+
+        .hero button {
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            background-color: #00d4ff;
+            color: black;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .hero button:hover {
+            background-color: #00aacc;
+        }
+
+        .hero button a {
+            color: black;
+            text-decoration: none;
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: rgba(0, 0, 0, 0.2);
+            color: #bbbbbb;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Django Start</h1>
+        <nav>
+            <a href="{% url 'home' %}">Главная</a>
+            <a href="{% url 'about' %}">О нас</a>
+            <a href="{% url 'contacts' %}">Контакты</a>
+            <a href="{% url 'tarifs' %}">Тарифы</a>
+            <a href="{% url 'info' %}">Информация</a>
+            <a href="{% url 'licence' %}">Лицензия</a>
+            <a href="{% url 'news' %}">Новости</a>
+            <a href="{% url 'location' %}">Адресат</a>
+            <a href="{% url 'forums' %}">Форумы</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Полезная информация</h2>
+        <p>Всё, что нужно знать о работе фреймворка Django и архитектуре нашего приложения в одном месте.</p>
+        <button><a href="{% url 'lerning' %}">Начать изучение</a></button>
+    </section>
+
+    <section style="max-width: 800px; margin: 0 auto 80px; padding: 0 20px;">
+
+        <div style="background: rgba(255, 255, 255, 0.04); padding: 25px; border-radius: 20px; margin-bottom: 20px; border-left: 4px solid #00d4ff; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);">
+            <h3 style="color: #00d4ff; margin-bottom: 10px; font-size: 24px;">Что такое Django?</h3>
+            <p style="color: #ccc; line-height: 1.6; font-size: 16px;">
+                Это мощный Python-фреймворк для веб-разработки. Он работает по принципу <strong>MVT (Model-View-Template)</strong>.
+                Django берет на себя всю рутину: работу с базами данных, безопасность и админку, позволяя тебе сфокусироваться на коде приложения.
+            </p>
+        </div>
+
+        <div style="background: rgba(255, 255, 255, 0.04); padding: 25px; border-radius: 20px; margin-bottom: 20px; border-left: 4px solid #00d4ff; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);">
+            <h3 style="color: #00d4ff; margin-bottom: 10px; font-size: 24px;">Что такое маршрутизация?</h3>
+            <p style="color: #ccc; line-height: 1.6; font-size: 16px;">
+                Маршрутизация — это процесс выбора оптимального пути для передачи данных (пакетов) от отправителя к получателю через одну или несколько сетей.
+            </p>
+        </div>
+
+        <div style="background: rgba(255, 255, 255, 0.04); padding: 25px; border-radius: 20px; border-left: 4px solid #00d4ff; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);">
+            <h3 style="color: #00d4ff; margin-bottom: 10px; font-size: 24px;">Каковы наши следующие шаги?</h3>
+            <p style="color: #ccc; line-height: 1.6; font-size: 16px;">
+                Сейчас наш сайт статический. Следующий логический этап — это подключение встроенной базы данных <strong>SQLite</strong>,
+                чтобы мы могли не просто писать текст в HTML-файлах, а динамически сохранять и доставать информацию через Django Models.
+            </p>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>Мой первый проект на Django</p>
+    </footer>
+
+</body>
+</html>

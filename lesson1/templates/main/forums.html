@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тарифы — Django Start</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1e1e2f, #2d2d44);
+            color: white;
+            min-height: 100vh;
+        }
+
+        header {
+            padding: 30px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgba(0, 0, 0, 0.2);
+        }
+
+        header h1 {
+            font-size: 28px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00d4ff;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px 50px;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            color: #d6d6d6;
+        }
+
+        .hero button {
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            background-color: #00d4ff;
+            color: black;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .hero button:hover {
+            background-color: #00aacc;
+        }
+
+        .hero button a {
+            color: black;
+            text-decoration: none;
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+
+        /* Добавили контейнер для карточек, чтобы центрировать их */
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            padding: 0 20px 80px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background-color: rgba(255, 255, 255, 0.08);
+            width: 300px;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            transition: 0.3s;
+            text-align: left;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            font-size: 16px;
+            color: #dddddd;
+            line-height: 1.5;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: rgba(0, 0, 0, 0.2);
+            color: #bbbbbb;
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+
+
+    <header>
+        <h1>Django Start</h1>
+        <nav>
+            <a href="{% url 'home' %}">Главная</a>
+            <a href="{% url 'about' %}">О нас</a>
+            <a href="{% url 'contacts' %}">Контакты</a>
+            <a href="{% url 'tarifs' %}">Тарифы</a>
+            <a href="{% url 'info' %}">Информация</a>
+            <a href="{% url 'licence' %}">Лицензия</a>
+            <a href="{% url 'news' %}">Новости</a>
+            <a href="{% url 'location' %}">Адресат</a>
+            <a href="{% url 'forums' %}">Форумы</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Обсуждения и Форум</h2>
+        <p>Задавай вопросы, делись опытом разработки и общайся с единомышленниками.</p>
+    </section>
+
+    <div class="forum-container">
+        <div class="forum-row" style="border-left: 4px solid #00d4ff;">
+            <div>
+                <h3 style="color: #fff; margin-bottom: 5px;">Разработка на Django</h3>
+                <p style="color: #aaa; font-size: 14px;">Вопросы по ORM, вьюхам, маршрутам и деплою приложений.</p>
+            </div>
+            <div style="text-align: right; color: #00d4ff; font-weight: bold; font-size: 14px;">124 тем</div>
+        </div>
+
+        <div class="forum-row" style="border-left: 4px solid #a855f7;">
+            <div>
+                <h3 style="color: #fff; margin-bottom: 5px;">Фронтенд & Стили</h3>
+                <p style="color: #aaa; font-size: 14px;">Обсуждение CSS Grid, Flexbox, адаптивной верстки и UI/UX шаблонов.</p>
+            </div>
+            <div style="text-align: right; color: #a855f7; font-weight: bold; font-size: 14px;">89 тем</div>
+        </div>
+
+        <div class="forum-row" style="border-left: 4px solid #22c55e;">
+            <div>
+                <h3 style="color: #fff; margin-bottom: 5px;">Флудилка / Оффтоп</h3>
+                <p style="color: #aaa; font-size: 14px;">Разговоры на любые свободные темы, игры, IT-новости и софт.</p>
+            </div>
+            <div style="text-align: right; color: #22c55e; font-weight: bold; font-size: 14px;">342 темы</div>
+        </div>
+    </div>
+
+    <footer><p>Мой первый проект на Django</p></footer>
+</body>
+</html>
